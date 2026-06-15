@@ -989,7 +989,7 @@ h1, h2, h3, h4, h5, h6 {
 /* ==================== RESPONSIVE DESIGN ==================== */
 @media (max-width: 1024px) {
     .container {
-        padding: 0 30px;
+        padding: 0 20px;
     }
 
     .mission-vision {
@@ -1002,6 +1002,34 @@ h1, h2, h3, h4, h5, h6 {
 
     .hero-title {
         font-size: 2.5rem;
+    }
+
+    /* Navbar adjustments for laptop / medium screens to prevent CTA overlap */
+    .nav-container {
+        padding: 0 16px;
+    }
+
+    .logo {
+        height: 36px;
+    }
+
+    .logo-container {
+        gap: 8px;
+    }
+
+    .nav-menu {
+        gap: 16px;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .nav-link {
+        font-size: 0.95rem;
+    }
+
+    .cta-nav {
+        padding: 8px 16px;
+        font-size: 0.9rem;
     }
 }
 
