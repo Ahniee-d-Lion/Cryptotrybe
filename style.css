@@ -30,7 +30,7 @@ body {
 .container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 40px;
+    padding: 0 20px;
 }
 
 /* ==================== TYPOGRAPHY ==================== */
@@ -95,6 +95,7 @@ h1, h2, h3, h4, h5, h6 {
 .logo {
     height: 40px;
     width: auto;
+    max-width: 160px;
     object-fit: contain;
 }
 
@@ -225,25 +226,25 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-logo {
-    height: 120px;
-    width: 120px;
+    height: clamp(64px, 12vw, 120px);
+    width: clamp(64px, 12vw, 120px);
     border-radius: 50%;
     object-fit: cover;
     filter: drop-shadow(0 0 20px rgba(0, 230, 118, 0.6));
 }
 
 .hero-title {
-    font-size: 3.5rem;
-    line-height: 1.2;
+    font-size: clamp(1.6rem, 4.5vw, 3.5rem);
+    line-height: 1.15;
     margin-bottom: 20px;
     text-shadow: 0 0 30px rgba(0, 230, 118, 0.3);
     animation: slideUp 1s ease 0.2s backwards;
 }
 
 .hero-subtitle {
-    font-size: 1.4rem;
+    font-size: clamp(0.95rem, 2.2vw, 1.4rem);
     color: var(--text-muted);
-    max-width: 600px;
+    max-width: 90%;
     margin: 0 auto 40px;
     animation: slideUp 1s ease 0.4s backwards;
 }
