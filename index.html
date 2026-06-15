@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoTrybe - Africa's Fastest Growing Crypto Learning Community</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="./Screenshot_20260610-135522.jpg" alt="CryptoTrybe Logo" class="logo">
+                <span class="brand-name">CryptoTrybe</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#communities" class="nav-link">Communities</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link cta-nav">Join Community</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <img src="./IMG_0174@2074844186.jpg" alt="CryptoTrybe Community" class="hero-bg-image active">
+            <img src="./_ART2839@-2047896560.jpg" alt="CryptoTrybe Meetup" class="hero-bg-image">
+            <img src="./IMG_0024@1044194750.jpg" alt="CryptoTrybe Event" class="hero-bg-image">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="logo-hero">
+                <img src="./Screenshot_20260610-135522.jpg" alt="CryptoTrybe" class="hero-logo">
+            </div>
+            <h1 class="hero-title">Africa's Fastest Growing Web3 Ecosystem</h1>
+            <p class="hero-subtitle">Empowering Africans through Crypto, Blockchain, Financial Education, Networking and Innovation</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">Join Community</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('events')">Explore Events</button>
+            </div>
+            <div class="hero-tagline">
+                <span class="tagline-text">Learn. Connect. Build.</span>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About CryptoTrybe</h2>
+            
+            <div class="about-content">
+                <div class="mission-vision">
+                    <div class="card glass-card">
+                        <div class="card-icon">🎯</div>
+                        <h3>Our Mission</h3>
+                        <p>To educate, connect, and empower Africans through crypto and blockchain knowledge, creating pathways to financial independence and Web3 opportunities.</p>
+                    </div>
+                    <div class="card glass-card">
+                        <div class="card-icon">🚀</div>
+                        <h3>Our Vision</h3>
+                        <p>To build Africa's most impactful crypto learning ecosystem, driving innovation and economic empowerment across the continent.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card glass-card">
+                        <h4 class="stat-number">30+</h4>
+                        <p class="stat-label">Events Hosted</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <h4 class="stat-number">6</h4>
+                        <p class="stat-label">Active Cities</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <h4 class="stat-number">2000+</h4>
+                        <p class="stat-label">Community Members</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <h4 class="stat-number">100%</h4>
+                        <p class="stat-label">Commitment to Growth</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <h2 class="section-title">Our Programs & Events</h2>
+            <p class="section-subtitle">Join our dynamic events and programs designed to accelerate your crypto journey</p>
+            
+            <div class="events-grid">
+                <!-- Event 1: Wealth Mastery Retreat -->
+                <div class="event-card glass-card" onclick="openEventGallery('wealth-retreat')">
+                    <div class="event-image">
+                        <img src="./IMG-20260615-WA0012.jpg" alt="Wealth Mastery Retreat">
+                        <div class="event-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <h3>CryptoTrybe Wealth Mastery Retreat</h3>
+                        <p>Focuses on wealth creation, financial literacy, crypto education, networking, and personal growth in an immersive retreat setting.</p>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Event 2: Meetups -->
+                <div class="event-card glass-card" onclick="openEventGallery('meetups')">
+                    <div class="event-image">
+                        <img src="./IMG-20260610-WA0036.jpg" alt="CryptoTrybe Meetups">
+                        <div class="event-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <h3>CryptoTrybe Meetups</h3>
+                        <p>Community gatherings designed to help members learn, connect, and build meaningful relationships across our African chapters.</p>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Event 3: Crypto In The City -->
+                <div class="event-card glass-card" onclick="openEventGallery('crypto-city')">
+                    <div class="event-image">
+                        <img src="./IMG-20260610-WA0008.jpg" alt="Crypto In The City">
+                        <div class="event-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Crypto In The City</h3>
+                        <p>A city-wide initiative introducing people to cryptocurrency, blockchain technology, and Web3 opportunities with hands-on demonstrations.</p>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Event 4: Intensive Training -->
+                <div class="event-card glass-card" onclick="openEventGallery('training')">
+                    <div class="event-image">
+                        <img src="./IMG-20260527-WA0147.jpg" alt="Intensive Training">
+                        <div class="event-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <h3>CryptoTrybe Intensive Training</h3>
+                        <p>A practical training program helping beginners and intermediate learners gain hands-on crypto knowledge and real-world skills.</p>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Event 5: Popcorn & Protocol -->
+                <div class="event-card glass-card" onclick="openEventGallery('popcorn')">
+                    <div class="event-image">
+                        <img src="./IMG-20260610-WA0038.jpg" alt="Popcorn & Protocol">
+                        <div class="event-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Popcorn & Protocol</h3>
+                        <p>A relaxed and engaging event combining networking, crypto discussions, entertainment, and community bonding in a casual atmosphere.</p>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+
+                <!-- Event 6: Moon Mission -->
+                <div class="event-card glass-card" onclick="openEventGallery('moon-mission')">
+                    <div class="event-image">
+                        <img src="./IMG-20260610-WA0035.jpg" alt="Moon Mission Side Quest">
+                        <div class="event-overlay"></div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Hall of Alphas</h3>
+                        <p>A side quest that rewards legit trading alphas and deepens your market strategy through fun, mission-driven learning.</p>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Gallery Modal -->
+    <div id="eventGallery" class="gallery-modal">
+        <div class="gallery-container">
+            <button class="gallery-close" onclick="closeEventGallery()">&times;</button>
+            
+            <div class="gallery-main">
+                <img id="galleryImage" src="" alt="Event Gallery" class="gallery-image">
+                <button class="gallery-nav gallery-prev" onclick="prevGalleryImage()">&#10094;</button>
+                <button class="gallery-nav gallery-next" onclick="nextGalleryImage()">&#10095;</button>
+            </div>
+
+            <div class="gallery-info">
+                <h3 id="galleryTitle"></h3>
+                <div class="gallery-counter">
+                    <span id="galleryCounter">1 / 1</span>
+                </div>
+            </div>
+
+            <div class="gallery-thumbnails" id="galleryThumbnails"></div>
+        </div>
+    </div>
+
+    <!-- Learning Resources Section -->
+    <section id="resources" class="resources">
+        <div class="container">
+            <h2 class="section-title">Learning Resources</h2>
+            <p class="section-subtitle">Access our comprehensive library of educational materials</p>
+            
+            <div class="resources-grid">
+                <div class="resource-card glass-card">
+                    <div class="resource-icon">📚</div>
+                    <h3>Crypto Fundamentals</h3>
+                    <p>Learn the basics of cryptocurrency, blockchain technology, and how decentralized systems work.</p>
+                    <button class="btn btn-small">Explore</button>
+                </div>
+
+                <div class="resource-card glass-card">
+                    <div class="resource-icon">⛓️</div>
+                    <h3>Blockchain Basics</h3>
+                    <p>Understand blockchain architecture, consensus mechanisms, and distributed ledger technology.</p>
+                    <button class="btn btn-small">Explore</button>
+                </div>
+
+                <div class="resource-card glass-card">
+                    <div class="resource-icon">📊</div>
+                    <h3>Trading Education</h3>
+                    <p>Master trading strategies, technical analysis, risk management, and market dynamics.</p>
+                    <button class="btn btn-small">Explore</button>
+                </div>
+
+                <div class="resource-card glass-card">
+                    <div class="resource-icon">💰</div>
+                    <h3>DeFi</h3>
+                    <p>Explore decentralized finance, yield farming, liquidity pools, and smart contract interactions.</p>
+                    <button class="btn btn-small">Explore</button>
+                </div>
+
+                <div class="resource-card glass-card">
+                    <div class="resource-icon">🌐</div>
+                    <h3>Web3</h3>
+                    <p>Discover Web3 development, dApps, NFTs, DAOs, and the future of the internet.</p>
+                    <button class="btn btn-small">Explore</button>
+                </div>
+
+                <div class="resource-card glass-card">
+                    <div class="resource-icon">👥</div>
+                    <h3>Community Learning</h3>
+                    <p>Access recordings, slides, and materials from our community events and training sessions.</p>
+                    <button class="btn btn-small">Explore</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Communities Section -->
+    <section id="communities" class="communities">
+        <div class="container">
+            <h2 class="section-title">Our Communities</h2>
+            <p class="section-subtitle">Join CryptoTrybe chapters across Africa</p>
+            
+            <div class="communities-grid">
+                <div class="community-card glass-card flagship">
+                    <div class="community-badge">Flagship Chapter</div>
+                    <h3>Uyo, Akwa Ibom</h3>
+                    <p>Nigeria</p>
+                    <div class="community-info">The heart of CryptoTrybe, pioneering crypto education across Nigeria</div>
+                    <button class="btn btn-small">Join</button>
+                </div>
+
+                <div class="community-card glass-card">
+                    <h3>Lagos</h3>
+                    <p>Nigeria</p>
+                    <div class="community-info">Active community building crypto knowledge</div>
+                    <button class="btn btn-small">Join</button>
+                </div>
+
+                <div class="community-card glass-card">
+                    <h3>Port Harcourt</h3>
+                    <p>Nigeria</p>
+                    <div class="community-info">Growing chapter fostering blockchain innovation</div>
+                    <button class="btn btn-small">Join</button>
+                </div>
+
+                <div class="community-card glass-card">
+                    <h3>Abia</h3>
+                    <p>Nigeria</p>
+                    <div class="community-info">Emerging hub for crypto learners</div>
+                    <button class="btn btn-small">Join</button>
+                </div>
+
+                <div class="community-card glass-card">
+                    <h3>KNUST</h3>
+                    <p>Ghana</p>
+                    <div class="community-info">Capital city chapter connecting crypto enthusiasts</div>
+                    <button class="btn btn-small">Join</button>
+                </div>
+
+                <div class="community-card glass-card">
+                    <h3>Emerging Chapters</h3>
+                    <p>Across Africa</p>
+                    <div class="community-info">Building the future of crypto education</div>
+                    <button class="btn btn-small">Start Chapter</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item glass-card">
+                    <button type="button" class="faq-question">
+                        <span>What is CryptoTrybe?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>CryptoTrybe is Africa's fastest-growing crypto education community focused on learning, networking, financial literacy, blockchain education, and creating opportunities through Web3. We empower Africans with the knowledge and connections needed to thrive in the crypto space.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button type="button" class="faq-question">
+                        <span>Is joining CryptoTrybe free?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most CryptoTrybe events and community activities are free to join. Some specialized training programs or premium retreats may have a participation fee, but we aim to keep our core community offerings accessible to everyone.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button type="button" class="faq-question">
+                        <span>Do I need prior crypto experience to join?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No! CryptoTrybe welcomes everyone from complete beginners to experienced crypto enthusiasts. Our programs are designed to accommodate all levels, with beginner-friendly resources and advanced training available.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button type="button" class="faq-question">
+                        <span>How do I join a CryptoTrybe chapter?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Simply fill out the contact form on this page or visit your local chapter's page. You'll receive information about upcoming meetups, events, and how to connect with community leaders. Join our Telegram or WhatsApp groups to stay updated.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button type="button" class="faq-question">
+                        <span>Are events virtual or physical?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We host both! Our monthly meetups are primarily in-person at various locations across our chapters. Some specialized training programs and webinars are virtual, and special events like the Wealth Mastery Retreat are hybrid, providing flexibility for all members.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button type="button" class="faq-question">
+                        <span>How can I become a CryptoTrybe community leader?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We're always looking for passionate individuals to help lead and grow CryptoTrybe chapters. Get involved in your local community, attend events, and express your interest to community leaders. Leadership roles offer great opportunities to impact others' crypto journey.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Join our community and stay connected</p>
+            
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <form class="contact-form glass-card" id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your City/Chapter">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Connect With Us</h3>
+                    
+                    <div class="contact-methods glass-card">
+                        <div class="contact-method">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>thecryptotrybe@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">💬</div>
+                            <div>
+                                <h4>Telegram</h4>
+                                <p>@theCryptoTrybe</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+234 9029068567</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-icon" title="X">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 4L20 20" />
+                                <path d="M20 4L4 20" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" title="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" title="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a6 6 0 00-6 6v3H7v4h2v8h4v-8h3l1-4h-4V8a1 1 0 011-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" title="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                                <circle cx="17.5" cy="6.5" r="1.5"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>CryptoTrybe</h4>
+                    <p>Africa's Fastest Growing Crypto Learning Community</p>
+                    <p class="tagline">Learn. Connect. Build.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#communities">Communities</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Our Programs</h4>
+                    <ul>
+                        <li><a href="#">Wealth Mastery Retreat</a></li>
+                        <li><a href="#">Meetups</a></li>
+                        <li><a href="#">Crypto In The City</a></li>
+                        <li><a href="#">Training Programs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="#">X</a>
+                        <a href="#">Telegram</a>
+                        <a href="#">LinkedIn</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 CryptoTrybe. All rights reserved. Learn. Connect. Build. 🚀</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
